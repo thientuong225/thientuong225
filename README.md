@@ -1,79 +1,114 @@
 # Nguyen Hieu Thien Tuong
 
-**Information Technology Graduate | University of Information Technology – VNUHCM**
+**Information Technology Graduate | Software & IT Systems**
 
-Information Technology graduate with a background in programming, computer networks, operating systems, and software development. Interested in IT infrastructure, network administration, system operations, and technical support.
+I am an Information Technology graduate from the University of Information Technology – VNUHCM, with an interest in software development, system operations, and software quality.
+
+My academic and personal projects have given me practical experience in developing web applications, building backend APIs, integrating machine learning models, managing application logic, and troubleshooting technical issues.
+
+I have a foundation in programming, databases, computer networks, and operating systems. I enjoy learning new technologies, understanding how systems work, and solving technical problems.
+
+I am looking for opportunities to apply my knowledge, gain practical experience, and grow as an IT professional.
+
+---
+
+## Technical Background
+
+**Programming**
+- Python, JavaScript, SQL, C/C++
+
+**Application Development**
+- Flask, Node.js, Discord.js
+- REST API fundamentals
+- Web application development
+
+**Database & Data**
+- SQL and relational database fundamentals
+- Data processing and management
+
+**AI & Machine Learning**
+- TensorFlow, Keras
+- MobileNetV2, image classification
+
+**IT Systems & Networking**
+- Windows environments and PC troubleshooting
+- Computer networking fundamentals
+- TCP/IP, DNS, DHCP, VLAN
+- Basic network diagnostics
+
+**Software Quality**
+- Debugging and troubleshooting
+- Functional verification
+- Issue analysis and reproduction
+- Understanding expected system behavior
+
+**Tools**
+- Git, GitHub
+- Cisco Packet Tracer
+- Wireshark
+
+---
+
+## Selected Projects
+
+### Wildlife Safety Management System (WSMS)
+
+**Academic Project | Web Application & AI Integration**
+
+A prototype application focused on wildlife monitoring and bird identification in an airport safety context.
+
+**Technologies:** Python, Flask, TensorFlow, Keras, MobileNetV2, SQL, HTML, CSS, JavaScript.
+
+- Developed an image classification component using transfer learning with MobileNetV2.
+- Built backend API functionality with Flask to process image submissions and return prediction results.
+- Worked on integrating the machine learning model with the web application.
+- Explored data processing and management workflows for wildlife monitoring.
+
+[Repository](https://github.com/thientuong225/wildlife-safety-management-system)
+
+### Blood on the Clocktower Discord Bot
+
+**Personal Project | Backend Development**
+
+A Discord bot developed to assist with managing Blood on the Clocktower game sessions.
+
+**Technologies:** JavaScript, Node.js, Discord.js v14.
+
+- Developed slash commands for managing game sessions and players.
+- Implemented game-state management with channel-based data separation.
+- Built event-driven workflows for nominations, voting, and player status updates.
+- Handled asynchronous interactions, error handling, and debugging.
+
+[Repository](https://github.com/thientuong225/botc-bot)
+
+---
+
+## Experience
+
+**Internship – Airports Corporation of Vietnam (ACV)**  
+Tan Son Nhat International Airport
+
+September 2025 – November 2025
+
+---
 
 ## Education
 
 **University of Information Technology – Vietnam National University, Ho Chi Minh City**
 
 Bachelor's Degree in Information Technology  
-September 2022 – November 2026
-
 GPA: 3.00/4.00
 
-## Technical Skills
+---
 
-**Networking**
-- LAN, WAN, VLAN
-- IP Addressing, Subnet Mask, Default Gateway
-- DNS, DHCP
-- Cisco Packet Tracer, Wireshark
-- Network diagnostics: Ping, Tracert, Ipconfig
+## Languages
 
-**Operating Systems and Virtualization**
-- Windows installation and configuration
-- Driver and software installation
-- User account and permission management
-- VirtualBox and virtual machine configuration
-- Operating system troubleshooting
+- English: TOEIC 810
+- Japanese: JLPT N3
 
-**Hardware and IT Support**
-- PC assembly and hardware troubleshooting
-- RAM, SSD, HDD, CPU, and GPU inspection
-- Printer and peripheral configuration
-- Basic end-user technical support
-
-**Programming and Development**
-- Python, C, C++
-- SQL
-- Object-Oriented Programming
-- Git and GitHub
-
-**Other Skills**
-- Artificial Intelligence
-- Image Recognition
-- Microsoft Word, Excel, and PowerPoint
-
-## Experience
-
-**Intern – Control and Safety Department**  
-Airports Corporation of Vietnam (ACV) – Tan Son Nhat International Airport  
-September 2025 – November 2025 | 2 months
-
-Independently developed a prototype web application for bird recognition as part of an airport wildlife safety management project.
-
-## Projects
-
-**Wildlife Safety Management System (WSMS)**
-
-Individual Graduation Project | Prototype
-
-Developed a web-based prototype for bird recognition and wildlife safety management in an airport-related context.
-
-## Certifications and Languages
-
-**English:** TOEIC 810  
-**Japanese:** JLPT N3
-
-**Vocational Training Graduation Certificate – Information Technology**
-- Issuer: Phu Quoc Vocational Education and Continuing Education Center
-- Score: 9.6/10
-- Classification: Excellent
+---
 
 ## Contact
 
-Email: thientuong342@gmail.com  
-GitHub: https://github.com/thientuong225  
-Location: Phu Quoc City, Vietnam
+- GitHub: [thientuong225](https://github.com/thientuong225)
+- Email: thientuong342@gmail.com
