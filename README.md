@@ -98,6 +98,7 @@ September 2025 – November 2025
 
 Bachelor's Degree in Information Technology  
 GPA: 3.00/4.00
+September 2022 - November 2026
 
 ---
 
