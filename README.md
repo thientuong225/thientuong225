@@ -14,23 +14,18 @@ Graduation project · Flask, SQLite, TensorFlow, JavaScript
 
 ### [Veiled Court](https://veildcourt.ggff.net)
 
-Multiplayer web game for 4–8 players · Node.js
+Multiplayer web game for 4–8 players, with a Discord bot · Node.js, Discord.js v14
 
 - I wrote the requirements, directed AI coding agents and tested each build.
 - Deployed to Ubuntu with nginx and PM2.
-
+- The bot also runs Blood on the Clocktower sessions: 11 `/botc` commands for sign-ups, timed votes and player status.
+- 
 ### Bird image classifier rebuild (in progress)
 
 PyTorch, pandas
 
 - Rebuilt the 10-species dataset after finding mislabelled classes: 1,283 photos, split by photographer.
 - Building a PyTorch pipeline to compare the old and new models, with help from Claude.
-
-### Blood on the Clocktower Discord bot
-
-Node.js, Discord.js v14 · private repository
-
-- 11 slash commands for sign-ups, timed votes and player status; code written with AI.
 
 ## Skills
 
