@@ -12,14 +12,14 @@ Graduation project · Flask, SQLite, TensorFlow, JavaScript
 - MobileNetV2 classifier for 10 bird classes, served through a separate Flask API.
 - I defined the features, drafted code with AI tools, then debugged and integrated it.
 
-### [Veiled Court](https://veildcourt.ggff.net)
+### [Veiled Court](https://github.com/thientuong225/veiled-court)
 
-Multiplayer web game for 4–8 players, with a Discord bot · Node.js, Discord.js v14
+Multiplayer web game for 4–8 players, with a Discord bot · Node.js, Discord.js v14 · [Play it](https://veildcourt.ggff.net)
 
 - I wrote the requirements, directed AI coding agents and tested each build.
 - Deployed to Ubuntu with nginx and PM2.
 - The bot also runs Blood on the Clocktower sessions: 11 `/botc` commands for sign-ups, timed votes and player status.
-  
+
 ### Bird image classifier rebuild (in progress)
 
 PyTorch, pandas
