@@ -19,7 +19,7 @@ Multiplayer web game for 4–8 players, with a Discord bot · Node.js, Discord.j
 - I wrote the requirements, directed AI coding agents and tested each build.
 - Deployed to Ubuntu with nginx and PM2.
 - The bot also runs Blood on the Clocktower sessions: 11 `/botc` commands for sign-ups, timed votes and player status.
-- 
+  
 ### Bird image classifier rebuild (in progress)
 
 PyTorch, pandas
