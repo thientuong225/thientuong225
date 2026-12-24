@@ -1,115 +1,53 @@
 # Nguyen Hieu Thien Tuong
 
-**Information Technology Graduate | Software & IT Systems**
+IT graduate from the University of Information Technology, VNU-HCM, based in Ho Chi Minh City. Looking for an AI or software intern/fresher role.
 
-I am an Information Technology graduate from the University of Information Technology – VNUHCM, with an interest in software development, system operations, and software quality.
+## Projects
 
-My academic and personal projects have given me practical experience in developing web applications, building backend APIs, integrating machine learning models, managing application logic, and troubleshooting technical issues.
+### [Wildlife Safety Management System](https://github.com/thientuong225/wildlife-safety-management-system)
 
-I have a foundation in programming, databases, computer networks, and operating systems. I enjoy learning new technologies, understanding how systems work, and solving technical problems.
+Graduation project · Flask, SQLite, TensorFlow, JavaScript
 
-I am looking for opportunities to apply my knowledge, gain practical experience, and grow as an IT professional.
+- Web prototype for airport bird records, with REST endpoints and Excel export.
+- MobileNetV2 classifier for 10 bird classes, served through a separate Flask API.
+- I defined the features, drafted code with AI tools, then debugged and integrated it.
 
----
+### [Veiled Court](https://veildcourt.ggff.net)
 
-## Technical Background
+Multiplayer web game for 4–8 players · Node.js
 
-**Programming**
-- Python, JavaScript, SQL, C/C++
+- I wrote the requirements, directed AI coding agents and tested each build.
+- Deployed to Ubuntu with nginx and PM2.
 
-**Application Development**
-- Flask, Node.js, Discord.js
-- REST API fundamentals
-- Web application development
+### Bird image classifier rebuild (in progress)
 
-**Database & Data**
-- SQL and relational database fundamentals
-- Data processing and management
+PyTorch, pandas
 
-**AI & Machine Learning**
-- TensorFlow, Keras
-- MobileNetV2, image classification
+- Rebuilt the 10-species dataset after finding mislabelled classes: 1,283 photos, split by photographer.
+- Building a PyTorch pipeline to compare the old and new models, with help from Claude.
 
-**IT Systems & Networking**
-- Windows environments and PC troubleshooting
-- Computer networking fundamentals
-- TCP/IP, DNS, DHCP, VLAN
-- Basic network diagnostics
+### Blood on the Clocktower Discord bot
 
-**Software Quality**
-- Debugging and troubleshooting
-- Functional verification
-- Issue analysis and reproduction
-- Understanding expected system behavior
+Node.js, Discord.js v14 · private repository
 
-**Tools**
-- Git, GitHub
-- Cisco Packet Tracer
-- Wireshark
+- 11 slash commands for sign-ups, timed votes and player status; code written with AI.
 
----
+## Skills
 
-## Selected Projects
-
-### Wildlife Safety Management System (WSMS)
-
-**Academic Project | Web Application & AI Integration**
-
-A prototype application focused on wildlife monitoring and bird identification in an airport safety context.
-
-**Technologies:** Python, Flask, TensorFlow, Keras, MobileNetV2, SQL, HTML, CSS, JavaScript.
-
-- Developed an image classification component using transfer learning with MobileNetV2.
-- Built backend API functionality with Flask to process image submissions and return prediction results.
-- Worked on integrating the machine learning model with the web application.
-- Explored data processing and management workflows for wildlife monitoring.
-
-[Repository](https://github.com/thientuong225/wildlife-safety-management-system)
-
-### Blood on the Clocktower Discord Bot
-
-**Personal Project | Backend Development**
-
-A Discord bot developed to assist with managing Blood on the Clocktower game sessions.
-
-**Technologies:** JavaScript, Node.js, Discord.js v14.
-
-- Developed slash commands for managing game sessions and players.
-- Implemented game-state management with channel-based data separation.
-- Built event-driven workflows for nominations, voting, and player status updates.
-- Handled asynchronous interactions, error handling, and debugging.
-
-[Repository](https://github.com/thientuong225/botc-bot)
-
----
+- **Programming:** Python, JavaScript, SQL, C/C++
+- **Web and tools:** Flask, Node.js, REST APIs, SQLite, Git, Linux (Ubuntu), nginx
+- **Machine learning:** TensorFlow/Keras, transfer learning; PyTorch (basic)
+- **Networking basics:** TCP/IP, DNS, DHCP, VLAN, Wireshark, Cisco Packet Tracer
+- **Basic experience:** React, MongoDB, Docker
 
 ## Experience
 
-**Internship – Airports Corporation of Vietnam (ACV)**  
-Tan Son Nhat International Airport
-
-September 2025 – November 2025
-
----
-
-## Education
-
-**University of Information Technology – Vietnam National University, Ho Chi Minh City**
-
-Bachelor's Degree in Information Technology  
-GPA: 3.00/4.00
-September 2022 - November 2026
-
----
+Intern, Airports Corporation of Vietnam (ACV), Sep – Nov 2025
 
 ## Languages
 
-- English: TOEIC 810
-- Japanese: JLPT N3
-
----
+Vietnamese (native) · English (TOEIC 810) · Japanese (JLPT N3)
 
 ## Contact
 
-- GitHub: [thientuong225](https://github.com/thientuong225)
-- Email: thientuong342@gmail.com
+[Email](mailto:thientuong342@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-hi%E1%BA%BFu-thi%C3%AAn-t%C6%B0%E1%BB%9Dng-12bbb4298/)
