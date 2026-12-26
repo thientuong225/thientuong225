@@ -12,6 +12,14 @@ LLM chatbot in Vietnamese and English · Python, Gemini API, basic RAG
 - Input and output filters, fallback replies and a 23-question test set.
 - I wrote the chat function, filters and lookup with guidance from Claude, which drafted the notes and tests.
 
+### [Bird image classifier](https://github.com/thientuong225/bird-image-classifier)
+
+Image classification for ten kinds of birds · PyTorch, torchvision, pandas
+
+- Gets 168 of 184 test photos right (91%). My older graduation project model gets 75 right (41%) on the same photos.
+- Rebuilt the photo set after finding wrong labels: 1,283 photos, split by photographer.
+- I ran every step in Colab, wrote the size filter and filled in the split. Claude wrote the training and comparison code.
+
 ### [Wildlife Safety Management System](https://github.com/thientuong225/wildlife-safety-management-system)
 
 Graduation project · Flask, SQLite, TensorFlow, JavaScript
@@ -19,13 +27,6 @@ Graduation project · Flask, SQLite, TensorFlow, JavaScript
 - Web prototype for airport bird records, with REST endpoints and Excel export.
 - MobileNetV2 classifier for 10 bird classes, served through a separate Flask API.
 - I defined the features, drafted code with AI tools, then debugged and integrated it.
-
-### Bird image classifier rebuild (in progress)
-
-PyTorch, pandas
-
-- Rebuilt the 10-species dataset after finding mislabelled classes: 1,283 photos, split by photographer.
-- Building a PyTorch pipeline to compare the old and new models, with help from Claude.
 
 ### [Veiled Court](https://github.com/thientuong225/veiled-court)
 
