@@ -4,6 +4,14 @@ IT graduate from the University of Information Technology, VNU-HCM, based in Ho 
 
 ## Projects
 
+### [Bird Q&A assistant](https://github.com/thientuong225/bird-qa-assistant)
+
+LLM chatbot in Vietnamese and English · Python, Gemini API, basic RAG
+
+- Answers from notes on ten birds, adds the source link and says so when it has no data.
+- Input and output filters, fallback replies and a 23-question test set.
+- I wrote the chat function, filters and lookup with guidance from Claude, which drafted the notes and tests.
+
 ### [Wildlife Safety Management System](https://github.com/thientuong225/wildlife-safety-management-system)
 
 Graduation project · Flask, SQLite, TensorFlow, JavaScript
@@ -11,6 +19,13 @@ Graduation project · Flask, SQLite, TensorFlow, JavaScript
 - Web prototype for airport bird records, with REST endpoints and Excel export.
 - MobileNetV2 classifier for 10 bird classes, served through a separate Flask API.
 - I defined the features, drafted code with AI tools, then debugged and integrated it.
+
+### Bird image classifier rebuild (in progress)
+
+PyTorch, pandas
+
+- Rebuilt the 10-species dataset after finding mislabelled classes: 1,283 photos, split by photographer.
+- Building a PyTorch pipeline to compare the old and new models, with help from Claude.
 
 ### [Veiled Court](https://github.com/thientuong225/veiled-court)
 
@@ -20,18 +35,18 @@ Multiplayer web game for 4–8 players, with a Discord bot · Node.js, Discord.j
 - Deployed to Ubuntu with nginx and PM2.
 - The bot also runs Blood on the Clocktower sessions: 11 `/botc` commands for sign-ups, timed votes and player status.
 
-### Bird image classifier rebuild (in progress)
+### [Con Dấu (The Stamp)](https://github.com/thientuong225/con-dau)
 
-PyTorch, pandas
+Two-player co-op game, solo coursework · Unity, Mirror
 
-- Rebuilt the 10-species dataset after finding mislabelled classes: 1,283 photos, split by photographer.
-- Building a PyTorch pipeline to compare the old and new models, with help from Claude.
+- I designed the game and assembled it in Unity. The C# code and the art were made with AI.
 
 ## Skills
 
 - **Programming:** Python, JavaScript, SQL, C/C++
 - **Web and tools:** Flask, Node.js, REST APIs, SQLite, Git, Linux (Ubuntu), nginx
 - **Machine learning:** TensorFlow/Keras, transfer learning; PyTorch (basic)
+- **LLM apps:** Gemini API, prompt writing, RAG (basic)
 - **Networking basics:** TCP/IP, DNS, DHCP, VLAN, Wireshark, Cisco Packet Tracer
 - **Basic experience:** React, MongoDB, Docker
 
